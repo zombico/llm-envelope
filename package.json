@@ -1,0 +1,42 @@
+{
+  "name": "llm-envelope",
+  "version": "0.1.0",
+  "description": "One structured-output contract across Ollama, OpenAI, and Anthropic — hand any JSON Schema, get a conforming object back from any provider.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "llm",
+    "structured-output",
+    "json-schema",
+    "anthropic",
+    "openai",
+    "ollama",
+    "envelope",
+    "agent",
+    "mcp"
+  ],
+  "author": "Franz Ombico",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zombico/llm-envelope.git"
+  },
+  "homepage": "https://github.com/zombico/llm-envelope#readme",
+  "bugs": {
+    "url": "https://github.com/zombico/llm-envelope/issues"
+  }
+}
